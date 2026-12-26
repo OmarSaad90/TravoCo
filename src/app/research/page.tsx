@@ -14,7 +14,7 @@ const OG_IMAGE = {
 };
 
 export const metadata: Metadata = {
-  title: "Research & Insights — TRAVO",
+  title: "Construction Risk Research & Insights | TRAVO",
   description:
     "How TRAVO's engagement learning, public-data research and published foundations feed back into better risk models and training.",
   alternates: { canonical: "/research" },
@@ -23,14 +23,14 @@ export const metadata: Metadata = {
     siteName: "TRAVO",
     locale: "en_US",
     url: "/research",
-    title: "Research & Insights — TRAVO",
+    title: "Construction Risk Research & Insights | TRAVO",
     description:
       "How TRAVO's engagement learning, public-data research and published foundations feed back into better risk models and training.",
     images: [OG_IMAGE],
   },
   twitter: {
     card: "summary_large_image",
-    title: "Research & Insights — TRAVO",
+    title: "Construction Risk Research & Insights | TRAVO",
     description:
       "How TRAVO's engagement learning, public-data research and published foundations feed back into better risk models and training.",
     images: [OG_IMAGE],

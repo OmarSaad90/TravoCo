@@ -9,7 +9,7 @@ const OG_IMAGE = {
 };
 
 export const metadata: Metadata = {
-  title: "Projects — TRAVO",
+  title: "Construction Risk Project Experience | TRAVO",
   description:
     "Selected TRAVO engagements and principal project experience in construction risk assessment and decision analysis.",
   alternates: { canonical: "/projects" },
@@ -18,14 +18,14 @@ export const metadata: Metadata = {
     siteName: "TRAVO",
     locale: "en_US",
     url: "/projects",
-    title: "Projects — TRAVO",
+    title: "Construction Risk Project Experience | TRAVO",
     description:
       "Selected TRAVO engagements and principal project experience in construction risk assessment and decision analysis.",
     images: [OG_IMAGE],
   },
   twitter: {
     card: "summary_large_image",
-    title: "Projects — TRAVO",
+    title: "Construction Risk Project Experience | TRAVO",
     description:
       "Selected TRAVO engagements and principal project experience in construction risk assessment and decision analysis.",
     images: [OG_IMAGE],

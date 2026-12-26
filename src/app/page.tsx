@@ -11,25 +11,25 @@ const OG_IMAGE = {
 };
 
 export const metadata: Metadata = {
-  title: "TRAVO · Risk Assessment · Decision Analysis · Value Optimization",
+  title: "Construction Risk & Contingency Analysis | TRAVO",
   description:
-    "Independent construction risk assessment and decision analysis before capital is committed, funded, reserved or defended.",
+    "Independent cost and schedule risk analysis for construction owners, lenders, sureties and counsel in New Jersey and New York. Led by Dr. Karim S. Karam.",
   alternates: { canonical: "/" },
   openGraph: {
     type: "website",
     siteName: "TRAVO",
     locale: "en_US",
     url: "/",
-    title: "TRAVO · Risk Assessment · Decision Analysis · Value Optimization",
+    title: "Construction Risk & Contingency Analysis | TRAVO",
     description:
-      "Independent construction risk assessment and decision analysis before capital is committed, funded, reserved or defended.",
+      "Independent cost and schedule risk analysis for construction owners, lenders, sureties and counsel in New Jersey and New York. Led by Dr. Karim S. Karam.",
     images: [OG_IMAGE],
   },
   twitter: {
     card: "summary_large_image",
-    title: "TRAVO · Risk Assessment · Decision Analysis · Value Optimization",
+    title: "Construction Risk & Contingency Analysis | TRAVO",
     description:
-      "Independent construction risk assessment and decision analysis before capital is committed, funded, reserved or defended.",
+      "Independent cost and schedule risk analysis for construction owners, lenders, sureties and counsel in New Jersey and New York. Led by Dr. Karim S. Karam.",
     images: [OG_IMAGE],
   },
 };

@@ -10,25 +10,25 @@ const OG_IMAGE = {
 };
 
 export const metadata: Metadata = {
-  title: "Services — TRAVO",
+  title: "Quantitative Construction Risk Analysis Services | TRAVO",
   description:
-    "TRAVO's construction risk and decision-analysis services organized by practice mode — predictive, adaptive, forensic and learning — from the Project Risk Screen to counsel-directed quantum review.",
+    "Contingency analysis, preconstruction risk review, lender monitoring, contractor completion risk, and delay and quantum analysis for construction projects.",
   alternates: { canonical: "/services" },
   openGraph: {
     type: "website",
     siteName: "TRAVO",
     locale: "en_US",
     url: "/services",
-    title: "Services — TRAVO",
+    title: "Quantitative Construction Risk Analysis Services | TRAVO",
     description:
-      "TRAVO's construction risk and decision-analysis services organized by practice mode — predictive, adaptive, forensic and learning — from the Project Risk Screen to counsel-directed quantum review.",
+      "Contingency analysis, preconstruction risk review, lender monitoring, contractor completion risk, and delay and quantum analysis for construction projects.",
     images: [OG_IMAGE],
   },
   twitter: {
     card: "summary_large_image",
-    title: "Services — TRAVO",
+    title: "Quantitative Construction Risk Analysis Services | TRAVO",
     description:
-      "TRAVO's construction risk and decision-analysis services organized by practice mode — predictive, adaptive, forensic and learning — from the Project Risk Screen to counsel-directed quantum review.",
+      "Contingency analysis, preconstruction risk review, lender monitoring, contractor completion risk, and delay and quantum analysis for construction projects.",
     images: [OG_IMAGE],
   },
 };

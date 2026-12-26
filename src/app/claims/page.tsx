@@ -10,25 +10,25 @@ const OG_IMAGE = {
 };
 
 export const metadata: Metadata = {
-  title: "Claims & Disputes — TRAVO",
+  title: "Construction Delay & Quantum Analysis for Counsel | TRAVO",
   description:
-    "Counsel-directed technical analysis of construction cost, schedule, controls and quantum, before and after positions harden.",
+    "Independent construction delay, cost and quantum analysis, directed by counsel, before and after positions harden.",
   alternates: { canonical: "/claims" },
   openGraph: {
     type: "website",
     siteName: "TRAVO",
     locale: "en_US",
     url: "/claims",
-    title: "Claims & Disputes — TRAVO",
+    title: "Construction Delay & Quantum Analysis for Counsel | TRAVO",
     description:
-      "Counsel-directed technical analysis of construction cost, schedule, controls and quantum, before and after positions harden.",
+      "Independent construction delay, cost and quantum analysis, directed by counsel, before and after positions harden.",
     images: [OG_IMAGE],
   },
   twitter: {
     card: "summary_large_image",
-    title: "Claims & Disputes — TRAVO",
+    title: "Construction Delay & Quantum Analysis for Counsel | TRAVO",
     description:
-      "Counsel-directed technical analysis of construction cost, schedule, controls and quantum, before and after positions harden.",
+      "Independent construction delay, cost and quantum analysis, directed by counsel, before and after positions harden.",
     images: [OG_IMAGE],
   },
 };

@@ -10,7 +10,7 @@ const OG_IMAGE = {
 };
 
 export const metadata: Metadata = {
-  title: "Training & Seminars — TRAVO",
+  title: "Construction Risk Training & Seminars | TRAVO",
   description:
     "Executive seminars, short courses and workshops on construction risk assessment, uncertainty and decision analysis from TRAVO.",
   alternates: { canonical: "/training" },
@@ -19,14 +19,14 @@ export const metadata: Metadata = {
     siteName: "TRAVO",
     locale: "en_US",
     url: "/training",
-    title: "Training & Seminars — TRAVO",
+    title: "Construction Risk Training & Seminars | TRAVO",
     description:
       "Executive seminars, short courses and workshops on construction risk assessment, uncertainty and decision analysis from TRAVO.",
     images: [OG_IMAGE],
   },
   twitter: {
     card: "summary_large_image",
-    title: "Training & Seminars — TRAVO",
+    title: "Construction Risk Training & Seminars | TRAVO",
     description:
       "Executive seminars, short courses and workshops on construction risk assessment, uncertainty and decision analysis from TRAVO.",
     images: [OG_IMAGE],

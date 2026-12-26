@@ -9,25 +9,25 @@ const OG_IMAGE = {
 };
 
 export const metadata: Metadata = {
-  title: "Methodology — TRAVO",
+  title: "Monte Carlo Cost & Schedule Risk Analysis | TRAVO",
   description:
-    "TRAVO's decision architecture: how risk analysis, decision analysis and value optimization combine probability, simulation and governance into a defensible result.",
+    "How TRAVO uses Monte Carlo simulation, P50/P80 confidence levels and decision analysis to test construction budgets, schedules and contingency.",
   alternates: { canonical: "/methodology" },
   openGraph: {
     type: "website",
     siteName: "TRAVO",
     locale: "en_US",
     url: "/methodology",
-    title: "Methodology — TRAVO",
+    title: "Monte Carlo Cost & Schedule Risk Analysis | TRAVO",
     description:
-      "TRAVO's decision architecture: how risk analysis, decision analysis and value optimization combine probability, simulation and governance into a defensible result.",
+      "How TRAVO uses Monte Carlo simulation, P50/P80 confidence levels and decision analysis to test construction budgets, schedules and contingency.",
     images: [OG_IMAGE],
   },
   twitter: {
     card: "summary_large_image",
-    title: "Methodology — TRAVO",
+    title: "Monte Carlo Cost & Schedule Risk Analysis | TRAVO",
     description:
-      "TRAVO's decision architecture: how risk analysis, decision analysis and value optimization combine probability, simulation and governance into a defensible result.",
+      "How TRAVO uses Monte Carlo simulation, P50/P80 confidence levels and decision analysis to test construction budgets, schedules and contingency.",
     images: [OG_IMAGE],
   },
 };

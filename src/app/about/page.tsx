@@ -9,25 +9,25 @@ const OG_IMAGE = {
 };
 
 export const metadata: Metadata = {
-  title: "About — TRAVO",
+  title: "Dr. Karim S. Karam, Construction Risk Advisor | TRAVO",
   description:
-    "TRAVO is the commercial application of Dr. Karim S. Karam's research, industry and teaching experience in construction risk and decision analysis.",
+    "TRAVO is the construction risk advisory practice of Dr. Karim S. Karam, built on research, industry and teaching experience. Serving New Jersey and New York.",
   alternates: { canonical: "/about" },
   openGraph: {
     type: "website",
     siteName: "TRAVO",
     locale: "en_US",
     url: "/about",
-    title: "About — TRAVO",
+    title: "Dr. Karim S. Karam, Construction Risk Advisor | TRAVO",
     description:
-      "TRAVO is the commercial application of Dr. Karim S. Karam's research, industry and teaching experience in construction risk and decision analysis.",
+      "TRAVO is the construction risk advisory practice of Dr. Karim S. Karam, built on research, industry and teaching experience. Serving New Jersey and New York.",
     images: [OG_IMAGE],
   },
   twitter: {
     card: "summary_large_image",
-    title: "About — TRAVO",
+    title: "Dr. Karim S. Karam, Construction Risk Advisor | TRAVO",
     description:
-      "TRAVO is the commercial application of Dr. Karim S. Karam's research, industry and teaching experience in construction risk and decision analysis.",
+      "TRAVO is the construction risk advisory practice of Dr. Karim S. Karam, built on research, industry and teaching experience. Serving New Jersey and New York.",
     images: [OG_IMAGE],
   },
 };

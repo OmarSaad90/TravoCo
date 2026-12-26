@@ -9,7 +9,7 @@ const OG_IMAGE = {
 };
 
 export const metadata: Metadata = {
-  title: "How TRAVO Works — TRAVO",
+  title: "Risk Analysis Across the Construction Lifecycle | TRAVO",
   description:
     "One project lifecycle, one repeating Decision Cycle: how TRAVO converts information into risk intelligence, alternatives and a defensible decision.",
   alternates: { canonical: "/lifecycle" },
@@ -18,14 +18,14 @@ export const metadata: Metadata = {
     siteName: "TRAVO",
     locale: "en_US",
     url: "/lifecycle",
-    title: "How TRAVO Works — TRAVO",
+    title: "Risk Analysis Across the Construction Lifecycle | TRAVO",
     description:
       "One project lifecycle, one repeating Decision Cycle: how TRAVO converts information into risk intelligence, alternatives and a defensible decision.",
     images: [OG_IMAGE],
   },
   twitter: {
     card: "summary_large_image",
-    title: "How TRAVO Works — TRAVO",
+    title: "Risk Analysis Across the Construction Lifecycle | TRAVO",
     description:
       "One project lifecycle, one repeating Decision Cycle: how TRAVO converts information into risk intelligence, alternatives and a defensible decision.",
     images: [OG_IMAGE],

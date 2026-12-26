@@ -10,7 +10,7 @@ const OG_IMAGE = {
 };
 
 export const metadata: Metadata = {
-  title: "Contact \u2014 TRAVO",
+  title: "Contact TRAVO | Construction Risk Advisory, NJ & NY",
   description:
     "Start a decision-scoping call with TRAVO to discuss a construction cost, schedule, contingency or dispute decision.",
   alternates: { canonical: "/contact" },
@@ -19,14 +19,14 @@ export const metadata: Metadata = {
     siteName: "TRAVO",
     locale: "en_US",
     url: "/contact",
-    title: "Contact \u2014 TRAVO",
+    title: "Contact TRAVO | Construction Risk Advisory, NJ & NY",
     description:
       "Start a decision-scoping call with TRAVO to discuss a construction cost, schedule, contingency or dispute decision.",
     images: [OG_IMAGE],
   },
   twitter: {
     card: "summary_large_image",
-    title: "Contact \u2014 TRAVO",
+    title: "Contact TRAVO | Construction Risk Advisory, NJ & NY",
     description:
       "Start a decision-scoping call with TRAVO to discuss a construction cost, schedule, contingency or dispute decision.",
     images: [OG_IMAGE],
