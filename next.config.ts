@@ -14,6 +14,12 @@ const nextConfig: NextConfig = {
         destination: "/research#current-outlook",
         permanent: false,
       },
+      // Google still crawls /home, which has no page here, and was getting a 404.
+      {
+        source: "/home",
+        destination: "/",
+        permanent: true,
+      },
     ];
   },
 };
